@@ -16,13 +16,7 @@ A330+ needs the original A330-300 DLC. Without it, A330+ will not work. This rep
 
 ## Latest release
 
-- Version: v1.9
-- File: cmsl_A330_FuelBurn_v1.9.tme
-- Size: 4033 bytes
-- SHA-256: 581fd17ec90ab90f00b99709ddbe4a22862a8a4e7f4411ac70e3dc4bad9683b2
-- Aircraft: IPACS A330-300, Aerofly FS Global, Android
-- Author: cmsl
-
+- Unavailable
 ## Remove
 
 Close Aerofly, delete only the A330+ .tme file, and leave the original DLC where it is.
